@@ -5,7 +5,7 @@
 - 🌱 Working on **NovaCart** (E-Commerce Platform)  
 - 💻 Skilled in Java, Spring Boot, React, MySQL  
 - ☁️ Exploring Cloud & DevOps tools  
-- 📫 Reach me at: bibudhshukla@example.com  
+- 📫 Reach me at:sanujshukla2004@gmail.com
 
 ## 🔹 Projects
 - [NovaCart](https://github.com/Bibudhshukla/NovaCart) – Full Stack E-Commerce Platform  
