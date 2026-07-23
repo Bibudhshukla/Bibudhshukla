@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Bibudh 👋
+🚀 Full Stack Developer | Java & Spring Boot | React | Cloud Enthusiast  
 
-<!--
-**Bibudhshukla/Bibudhshukla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔹 About Me
+- 🌱 Working on **NovaCart** (E-Commerce Platform)  
+- 💻 Skilled in Java, Spring Boot, React, MySQL  
+- ☁️ Exploring Cloud & DevOps tools  
+- 📫 Reach me at: bibudhshukla@example.com  
 
-Here are some ideas to get you started:
+## 🔹 Projects
+- [NovaCart](https://github.com/Bibudhshukla/NovaCart) – Full Stack E-Commerce Platform  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔹 Connect with me
+[LinkedIn](https://www.linkedin.com/in/bibudh-shukla-29a4b525a/) | [Portfolio](https://yourwebsite.com)
