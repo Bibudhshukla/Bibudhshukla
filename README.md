@@ -8,7 +8,7 @@
 - 📫 Reach me at:  sanujshukla2004@gmail.com
 
 ## 🔹 Projects
-- [NovaCart](https://github.com/Bibudhshukla/NovaCart) – Full Stack E-Commerce Platform  
-
+- [NovaCart](https://github.com/Bibudhshukla/NovaCart) – Full Stack E-Commerce Platform.
+- [OnTap](https://github.com/Bibudhshukla/ontap) –OnTap is a full-stack web application.
 ## 🔹 Connect with me
 [LinkedIn](https://www.linkedin.com/in/bibudh-shukla-29a4b525a/) | [Portfolio](https://yourwebsite.com)
